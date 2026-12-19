@@ -1,0 +1,8 @@
+# Install only what you use. FFmpeg itself is a system package.
+google-genai>=1.30      # veo
+openai>=2.0             # sora
+runwayml>=4.0           # runway
+lumaai>=1.10            # luma
+replicate>=1.0          # replicate
+fal-client>=0.7         # fal
+pytest>=8               # tests

@@ -1,0 +1,21 @@
+{
+  "name": "alsidr-remotion-promo",
+  "private": true,
+  "description": "Code-driven product promo video (Remotion). Edit props, render MP4.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts ProductPromo out/promo-9x16.mp4",
+    "render:square": "remotion render src/index.ts ProductPromoSquare out/promo-1x1.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}
